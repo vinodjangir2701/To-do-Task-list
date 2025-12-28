@@ -1,0 +1,127 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+li {
+  list-style-type: none;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.task-wrapper {
+  margin: 0 auto;
+  width: 600px;
+  margin-top: 40px;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 2px 4px 10px rgb(230, 234, 255), 2px 10px 16px rgb(220, 224, 241);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.enterTask {
+  display: flex;
+  width: 100%;
+  margin-block: 18px;
+  position: relative;
+  align-items: center;
+}
+
+.enterTask label {
+  font-size: 16px;
+  padding-bottom: 10px;
+  font-weight: 100;
+  color: #6b6b6b;
+}
+
+.enterTask input {
+  font-size: 19px;
+  font-weight: 400;
+  padding: 12px 18px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  width: 100%;
+}
+
+/* button here  */
+.addbtn {
+  display: inline-block;
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  margin: 6px;
+  padding: 8px;
+  background-color: rgb(0, 0, 0);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+}
+
+.addbtn:hover{
+  background-color: rgb(40, 40, 40);
+}
+
+.submitlist{
+  margin: 6px;
+  padding: 8px 18px;
+  background-color: rgb(255, 255, 255);
+  color: #000000;
+  border: 2px solid rgb(0, 0, 0) ;
+  border-radius: 6px;
+  display: block;
+  margin: auto;
+  font-weight: bold;
+  margin-top: 40px;
+}
+
+.submitlist:hover, .submitlist:active{
+  background-color: rgb(0, 0, 0);
+  color: #fff;
+}
+
+.taskList li {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 8px;
+  background-color:rgba(242, 245, 245, 0.612);
+  margin-bottom: 8px;
+  border-radius: 4px;
+}
+
+.taskList>li>div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.taskList>div i {
+  font-size: 17px;
+}
+
+.taskList>div p {
+  font-size: 19px;
+}
+
+.donelist {
+  color: rgb(157, 157, 157);
+  text-decoration: line-through;
+}
+.fa-xmark{
+  padding-right: 10px;
+}
+.fa-xmark:hover {
+  color: rgb(219, 58, 58);
+}
+
+.fa-check:hover {
+  color: rgb(35, 148, 44);
+}

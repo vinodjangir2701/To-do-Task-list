@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-do-task-list</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="task-wrapper">
+    <div>
+      <h2>📋 To-do task </h2>
+
+      <div class="enterTask">
+        <!-- <label for="task">Task</label> -->
+        <input type="text" id="task" placeholder="Write task here">
+        <button class="addbtn"><i class="fa-solid fa-add"></i></button>
+      </div>
+      
+      <ul class="taskList">
+
+        <!-- list items will add here -->
+
+      </ul>
+    </div>
+  </div>
+
+   
+
+  <script>
+    let enterTask = document.querySelector(".enterTask");
+
+    // input  
+    let inputTask = document.querySelector("#task");
+
+    // input btn enter
+    let btn = document.querySelector("button");
+
+    // input list 
+    let tasklist = document.querySelector(".taskList");
+
+    // delete list 
+    
+
+    inputTask.addEventListener("keyup", function (e) {
+      if (e.key == "Enter") {
+        addItemList();
+      }
+    })
+
+
+    btn.addEventListener("click", function (e) {
+      addItemList();
+    });
+
+
+    function addItemList() {
+
+
+      if (inputTask.value.trim() == "") {
+        console.log("pls enter task");
+      }
+
+      else if (inputTask.value.trim() != "") {
+
+        let li = document.createElement("li");
+        let div = document.createElement("div");
+
+        let checkSpan = document.createElement("span");
+        checkSpan.innerHTML = '<i class="fa-solid fa-check"></i>';
+         
+        let p = document.createElement("p");
+
+        p.innerText = inputTask.value;
+        inputTask.value = " ";
+
+        let deleteSpan = document.createElement("span");
+        deleteSpan.innerHTML = '<i class="fa-solid fa-xmark">';
+
+        tasklist.append(li);
+        li.append(div);
+        div.append(checkSpan);
+        div.append(p);
+        li.append(deleteSpan);
+
+         
+        deleteSpan.onclick = function(){ 
+          li.remove();
+        }
+
+        checkSpan.onclick = function(){
+          li.classList.toggle("donelist");
+        }
+ 
+      }
+
+    };
+
+    
+
+
+  </script>
+
+</body>
+
+</html>
